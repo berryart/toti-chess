@@ -1,8 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "dxsr8zdwr16PmCyrTskc1OhQBKvNy9FV6MBX281KN4iJXVS/pxqIMcspqFAyisp8wQcjm/MLJRJjy+EAj8CeqQ==",
+  "dgSpecHash": "E8lz/iJaC03yZPlfEBSbMsup0FaXDNb/txvvdbJAPMUtPI3AthhelYAb7dKROAw9IGcxIbS5tqcGzIQAx+XPGA==",
   "success": true,
-  "projectFilePath": "C:\\Users\\Artem\\Desktop\\toti-chess\\Client\\Client\\Client.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\Artem\\Desktop\\toti-chess\\Client\\client\\Client.csproj",
+  "expectedPackageFiles": [
+    "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder\\microsoft.netcore.platforms\\1.1.0\\microsoft.netcore.platforms.1.1.0.nupkg.sha512",
+    "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder\\netstandard.library\\2.0.3\\netstandard.library.2.0.3.nupkg.sha512"
+  ],
   "logs": []
 }

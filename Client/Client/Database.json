@@ -1,0 +1,16 @@
+{
+    "users": {
+        "user1": {
+            "nickname": "User Nickname",
+            "sets": {
+                "set1": {
+                    "slot0": "Ra",
+                    "slot1": "Boren",
+                    "slot2": "Aira",
+                    "slot3": "Gorg",
+                    "slot4": "Casto"
+                }
+            }
+        }
+    }
+}

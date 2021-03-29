@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "wTQI7KAkoB9gKUG2ut9SD2GvNrWQj/H+vJGWeTwaDPKvZI67HRnoER1mLdNBZW0RNfPNEne3jrQBLAremq3p1A==",
+  "dgSpecHash": "MAhNJFJaEhbSAZyqgy4txLxP/RFOottWnlERnH03AGNooRhrPD2G9225dcsH5YZ+fax8GE1wWT4KrixiRdl1Zw==",
   "success": true,
-  "projectFilePath": "C:\\Users\\Artem\\Desktop\\toti-chess\\Client\\Tests\\Tests.csproj",
+  "projectFilePath": "C:\\Users\\Artem\\Desktop\\toti-chess\\Client\\tests\\Tests.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Artem\\.nuget\\packages\\microsoft.codecoverage\\16.5.0\\microsoft.codecoverage.16.5.0.nupkg.sha512",
     "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder\\microsoft.csharp\\4.0.1\\microsoft.csharp.4.0.1.nupkg.sha512",

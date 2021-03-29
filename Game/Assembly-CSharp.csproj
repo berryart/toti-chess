@@ -36,7 +36,10 @@
     <ImplicitlyExpandDesignTimeFacades>false</ImplicitlyExpandDesignTimeFacades>
   </PropertyGroup>
   <ItemGroup>
-     <Compile Include="Assets\Scripts\FirebaseWrapper.cs" />
+     <Compile Include="Assets\Scripts\FBWrapper.cs" />
+     <Compile Include="Assets\Scripts\Starter.cs" />
+     <Compile Include="Assets\Scripts\SceneManager.cs" />
+     <Compile Include="Assets\Scripts\HomeScreen\HomeScreenComp.cs" />
      <None Include="Assets\Firebase\m2repository\com\google\firebase\firebase-app-unity\maven-metadata.xml" />
      <None Include="Assets\Firebase\m2repository\com\google\firebase\firebase-auth-unity\maven-metadata.xml" />
      <None Include="Assets\Firebase\m2repository\com\google\firebase\firebase-database-unity\maven-metadata.xml" />
@@ -262,17 +265,23 @@
     <Reference Include="UnityEditor.UnityConnectModule">
         <HintPath>C:/Program Files/Unity/Hub/Editor/2020.3.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.UnityConnectModule.dll</HintPath>
     </Reference>
-    <Reference Include="Firebase.App">
-        <HintPath>C:/Users/Artem/Desktop/toti-chess/Game/Assets/Firebase/Plugins/Firebase.App.dll</HintPath>
+    <Reference Include="Firebase.Auth">
+        <HintPath>C:/Users/Artem/Desktop/toti-chess/Game/Assets/Firebase/Plugins/Firebase.Auth.dll</HintPath>
     </Reference>
     <Reference Include="Firebase.Database">
         <HintPath>C:/Users/Artem/Desktop/toti-chess/Game/Assets/Firebase/Plugins/Firebase.Database.dll</HintPath>
+    </Reference>
+    <Reference Include="Client">
+        <HintPath>C:/Users/Artem/Desktop/toti-chess/Game/Assets/Client.dll</HintPath>
     </Reference>
     <Reference Include="Unity.Tasks">
         <HintPath>C:/Users/Artem/Desktop/toti-chess/Game/Assets/Parse/Plugins/dotNet45/Unity.Tasks.dll</HintPath>
     </Reference>
     <Reference Include="Firebase.TaskExtension">
         <HintPath>C:/Users/Artem/Desktop/toti-chess/Game/Assets/Firebase/Plugins/Firebase.TaskExtension.dll</HintPath>
+    </Reference>
+    <Reference Include="Stater">
+        <HintPath>C:/Users/Artem/Desktop/toti-chess/Game/Assets/Stater.dll</HintPath>
     </Reference>
     <Reference Include="Google.MiniJson">
         <HintPath>C:/Users/Artem/Desktop/toti-chess/Game/Assets/Firebase/Plugins/Google.MiniJson.dll</HintPath>
@@ -283,8 +292,8 @@
     <Reference Include="Unity.Compat">
         <HintPath>C:/Users/Artem/Desktop/toti-chess/Game/Assets/Parse/Plugins/dotNet45/Unity.Compat.dll</HintPath>
     </Reference>
-    <Reference Include="Firebase.Auth">
-        <HintPath>C:/Users/Artem/Desktop/toti-chess/Game/Assets/Firebase/Plugins/Firebase.Auth.dll</HintPath>
+    <Reference Include="Firebase.App">
+        <HintPath>C:/Users/Artem/Desktop/toti-chess/Game/Assets/Firebase/Plugins/Firebase.App.dll</HintPath>
     </Reference>
     <Reference Include="netstandard">
         <HintPath>C:/Program Files/Unity/Hub/Editor/2020.3.1f1/Editor/Data/NetStandard/ref/2.0.0/netstandard.dll</HintPath>

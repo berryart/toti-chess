@@ -1225,6 +1225,29 @@
         "runtime": {
           "lib/netstandard1.3/System.Xml.XPath.XmlDocument.dll": {}
         }
+      },
+      "Client/1.0.0": {
+        "type": "project",
+        "framework": ".NETStandard,Version=v2.0",
+        "dependencies": {
+          "Stater": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Client.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Client.dll": {}
+        }
+      },
+      "Stater/1.0.0": {
+        "type": "project",
+        "framework": ".NETStandard,Version=v2.0",
+        "compile": {
+          "bin/placeholder/Stater.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Stater.dll": {}
+        }
       }
     }
   },
@@ -4565,10 +4588,21 @@
         "system.xml.xpath.xmldocument.4.3.0.nupkg.sha512",
         "system.xml.xpath.xmldocument.nuspec"
       ]
+    },
+    "Client/1.0.0": {
+      "type": "project",
+      "path": "../client/Client.csproj",
+      "msbuildProject": "../client/Client.csproj"
+    },
+    "Stater/1.0.0": {
+      "type": "project",
+      "path": "../../Stater/stater/Stater.csproj",
+      "msbuildProject": "../../Stater/stater/Stater.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net5.0": [
+      "Client >= 1.0.0",
       "Microsoft.NET.Test.Sdk >= 16.5.0",
       "NUnit >= 3.12.0",
       "NUnit3TestAdapter >= 3.16.1"
@@ -4581,11 +4615,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Artem\\Desktop\\toti-chess\\Client\\Tests\\Tests.csproj",
+      "projectUniqueName": "C:\\Users\\Artem\\Desktop\\toti-chess\\Client\\tests\\Tests.csproj",
       "projectName": "Tests",
-      "projectPath": "C:\\Users\\Artem\\Desktop\\toti-chess\\Client\\Tests\\Tests.csproj",
+      "projectPath": "C:\\Users\\Artem\\Desktop\\toti-chess\\Client\\tests\\Tests.csproj",
       "packagesPath": "C:\\Users\\Artem\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Artem\\Desktop\\toti-chess\\Client\\Tests\\obj\\",
+      "outputPath": "C:\\Users\\Artem\\Desktop\\toti-chess\\Client\\tests\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
@@ -4602,7 +4636,11 @@
       "frameworks": {
         "net5.0": {
           "targetAlias": "net5.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\Users\\Artem\\Desktop\\toti-chess\\Client\\client\\Client.csproj": {
+              "projectPath": "C:\\Users\\Artem\\Desktop\\toti-chess\\Client\\client\\Client.csproj"
+            }
+          }
         }
       },
       "warningProperties": {

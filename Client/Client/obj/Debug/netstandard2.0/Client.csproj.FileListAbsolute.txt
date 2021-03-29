@@ -1,0 +1,12 @@
+C:\Users\Artem\Desktop\toti-chess\Client\client\bin\Debug\netstandard2.0\Client.deps.json
+C:\Users\Artem\Desktop\toti-chess\Client\client\bin\Debug\netstandard2.0\Client.dll
+C:\Users\Artem\Desktop\toti-chess\Client\client\bin\Debug\netstandard2.0\Client.pdb
+C:\Users\Artem\Desktop\toti-chess\Client\client\bin\Debug\netstandard2.0\Stater.dll
+C:\Users\Artem\Desktop\toti-chess\Client\client\bin\Debug\netstandard2.0\Stater.pdb
+C:\Users\Artem\Desktop\toti-chess\Client\client\obj\Debug\netstandard2.0\Client.csprojAssemblyReference.cache
+C:\Users\Artem\Desktop\toti-chess\Client\client\obj\Debug\netstandard2.0\Client.AssemblyInfoInputs.cache
+C:\Users\Artem\Desktop\toti-chess\Client\client\obj\Debug\netstandard2.0\Client.AssemblyInfo.cs
+C:\Users\Artem\Desktop\toti-chess\Client\client\obj\Debug\netstandard2.0\Client.csproj.CoreCompileInputs.cache
+C:\Users\Artem\Desktop\toti-chess\Client\client\obj\Debug\netstandard2.0\Client.csproj.CopyComplete
+C:\Users\Artem\Desktop\toti-chess\Client\client\obj\Debug\netstandard2.0\Client.dll
+C:\Users\Artem\Desktop\toti-chess\Client\client\obj\Debug\netstandard2.0\Client.pdb
