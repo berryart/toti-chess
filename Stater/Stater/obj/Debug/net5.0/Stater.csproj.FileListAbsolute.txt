@@ -1,0 +1,12 @@
+C:\Users\Artem\Desktop\toti-chess\Stater\stater\bin\Debug\net5.0\Stater.deps.json
+C:\Users\Artem\Desktop\toti-chess\Stater\stater\bin\Debug\net5.0\Stater.dll
+C:\Users\Artem\Desktop\toti-chess\Stater\stater\bin\Debug\net5.0\ref\Stater.dll
+C:\Users\Artem\Desktop\toti-chess\Stater\stater\bin\Debug\net5.0\Stater.pdb
+C:\Users\Artem\Desktop\toti-chess\Stater\stater\obj\Debug\net5.0\Stater.csprojAssemblyReference.cache
+C:\Users\Artem\Desktop\toti-chess\Stater\stater\obj\Debug\net5.0\Stater.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Artem\Desktop\toti-chess\Stater\stater\obj\Debug\net5.0\Stater.AssemblyInfoInputs.cache
+C:\Users\Artem\Desktop\toti-chess\Stater\stater\obj\Debug\net5.0\Stater.AssemblyInfo.cs
+C:\Users\Artem\Desktop\toti-chess\Stater\stater\obj\Debug\net5.0\Stater.csproj.CoreCompileInputs.cache
+C:\Users\Artem\Desktop\toti-chess\Stater\stater\obj\Debug\net5.0\Stater.dll
+C:\Users\Artem\Desktop\toti-chess\Stater\stater\obj\Debug\net5.0\ref\Stater.dll
+C:\Users\Artem\Desktop\toti-chess\Stater\stater\obj\Debug\net5.0\Stater.pdb

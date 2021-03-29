@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "247703779264",
+    "firebase_url": "https://toti-chess-default-rtdb.firebaseio.com",
+    "project_id": "toti-chess",
+    "storage_bucket": "toti-chess.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:247703779264:android:e3136c9772c370b57dfa25",
+        "android_client_info": {
+          "package_name": "com.playtoti.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "247703779264-0qpiglqthkn7dl1q1rbppflboro1r1ms.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGRJKG3tgCCBoou9L_NLoMyTtOjgXtQR4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "247703779264-0qpiglqthkn7dl1q1rbppflboro1r1ms.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
