@@ -487,3 +487,26 @@ System memory in use after: 58.2 MB.
 Unloading 38 unused Assets to reduce memory usage. Loaded Objects now: 1622.
 Total: 1.943100 ms (FindLiveObjects: 0.182800 ms CreateObjectMapping: 0.033800 ms MarkObjects: 1.679000 ms  DeleteObjects: 0.046600 ms)
 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.017444 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.41 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.836 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.41 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1145 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 58.1 MB.
+System memory in use after: 58.2 MB.
+
+Unloading 38 unused Assets to reduce memory usage. Loaded Objects now: 1625.
+Total: 4.112100 ms (FindLiveObjects: 0.337800 ms CreateObjectMapping: 0.101900 ms MarkObjects: 3.544800 ms  DeleteObjects: 0.125300 ms)
+

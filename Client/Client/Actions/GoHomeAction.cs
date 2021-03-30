@@ -3,6 +3,8 @@ using Stater;
 
 
 namespace Client {
+    public enum PlayMode { AI, UNRANKED, RANKED }
+
     public class GoHomeAction : Stater.Action {
         public override bool IsValid => true;
 
@@ -12,7 +14,11 @@ namespace Client {
         }
 
         public override State Apply(State state) {
+            state["playMode"] = (int)PlayMode.AI;
+            state["playSet"] = "set1";
+
             sceneManager.LoadScene("HomeScene");
+            
             return state;
         }
     }

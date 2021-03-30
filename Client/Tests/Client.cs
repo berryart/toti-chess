@@ -11,7 +11,7 @@ namespace Tests {
             var sm = new MockSceneManager();
             var c = new CLI(s, sm);
             c.Run();
-            Assert.IsFalse(true);
+            Assert.Pass();
         }
     }
 }

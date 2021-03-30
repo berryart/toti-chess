@@ -1,0 +1,288 @@
+{
+    "structures": {
+        "Core": {
+            "type": 0,
+            "capture": {
+                "set": 3,
+                "action": "Capture",
+                "limit": 1
+            },
+            "talent": {
+                "set": 0,
+                "action": "CoreTalent"
+            },
+            "stats": {
+                "ranged": true,
+                "idolBlock": {
+                    "t": true,
+                    "tr": true,
+                    "r": true,
+                    "br": true,
+                    "b": true,
+                    "bl": true,
+                    "l": true,
+                    "tl": true
+                }                
+            }
+        },
+        "Idol": {
+            "type": 1,
+            "capture": {
+                "set": 3,
+                "action": "Capture",
+                "limit": 1
+            },
+            "stats": {
+                "ranged": true,
+                "protected": true
+            }
+        }
+    },
+    "creeps": {
+        "Pawn": {
+            "type": 2,
+            "hInfo": "Full description of hero...",
+            "tInfo": "Full description of talent...",
+            "move": {
+                "set": 1,
+                "action": "Movement",
+                "limit": 2
+            },
+            "capture": {
+                "set": 2,
+                "action": "Capture",
+                "limit": 1
+            }
+        },
+        "Bishop": {
+            "type": 4,
+            "hInfo": "Full description of hero...",
+            "tInfo": "Full description of talent...",
+            "move": {
+                "set": 2,
+                "action": "Movement"
+            },
+            "capture": {
+                "set": 2,
+                "action": "Capture"
+            }
+        },
+        "Knight": {
+            "type": 3,
+            "hInfo": "Full description of hero...",
+            "tInfo": "Full description of talent...",
+            "move": {
+                "set": 4,
+                "action": "Movement",
+                "limit": 1
+            },
+            "capture": {
+                "set": 4,
+                "action": "Capture",
+                "limit": 1
+            }
+        }
+    },
+    "heroes": {
+        "Ra": {
+            "type": 6,
+            "hInfo": "Full description of hero...",
+            "tInfo": "Full description of talent...",
+            "move": {
+                "set": 4,
+                "action": "Movement",
+                "limit": 1
+            },
+            "capture": {
+                "set": 4,
+                "action": "Capture",
+                "limit": 1
+            },
+            "talent": {
+                "set": 4,
+                "action": "Protection",
+                "limit": 1
+            }               
+        },
+        "Cyrus": {
+            "type": 3,
+            "hInfo": "Full description of hero...",
+            "tInfo": "Full description of talent...",
+            "move": {
+                "set": 4,
+                "action": "Movement",
+                "limit": 1
+            },
+            "capture": {
+                "set": 4,
+                "action": "Capture",
+                "limit": 1
+            },
+            "talent": {
+                "set": 4,
+                "action": "Protection",
+                "limit": 1
+            }               
+        },
+        "Tang": {
+            "type": 5,
+            "hInfo": "Full description of hero...",
+            "tInfo": "Full description of talent...",
+            "move": {
+                "set": 4,
+                "action": "Movement",
+                "limit": 1
+            },
+            "capture": {
+                "set": 4,
+                "action": "Capture",
+                "limit": 1
+            },
+            "talent": {
+                "set": 4,
+                "action": "Protection",
+                "limit": 1
+            }               
+        },
+        "Aira": {
+            "type": 4,
+            "hInfo": "Full description of hero...",
+            "tInfo": "Full description of talent...",
+            "move": {
+                "set": 4,
+                "action": "Movement",
+                "limit": 1
+            },
+            "capture": {
+                "set": 4,
+                "action": "Capture",
+                "limit": 1
+            },
+            "talent": {
+                "set": 4,
+                "action": "Protection",
+                "limit": 1
+            }               
+        },
+        "Casto": {
+            "type": 3,
+            "hInfo": "Full description of hero...",
+            "tInfo": "Full description of talent...",
+            "move": {
+                "set": 4,
+                "action": "Movement",
+                "limit": 1
+            },
+            "capture": {
+                "set": 4,
+                "action": "Capture",
+                "limit": 1
+            },
+            "talent": {
+                "set": 4,
+                "action": "Protection",
+                "limit": 1
+            }               
+        },
+        "Rog": {
+            "type": 3,
+            "hInfo": "Full description of hero...",
+            "tInfo": "Full description of talent...",
+            "move": {
+                "set": 4,
+                "action": "Movement",
+                "limit": 1
+            },
+            "capture": {
+                "set": 4,
+                "action": "Capture",
+                "limit": 1
+            },
+            "talent": {
+                "set": 4,
+                "action": "Protection",
+                "limit": 1
+            }               
+        },
+        "Urn": {
+            "type": 4,
+            "hInfo": "Full description of hero...",
+            "tInfo": "Full description of talent...",
+            "move": {
+                "set": 4,
+                "action": "Movement",
+                "limit": 1
+            },
+            "capture": {
+                "set": 4,
+                "action": "Capture",
+                "limit": 1
+            },
+            "talent": {
+                "set": 4,
+                "action": "Protection",
+                "limit": 1
+            }               
+        },
+        "Mokosh": {
+            "type": 4,
+            "hInfo": "Full description of hero...",
+            "tInfo": "Full description of talent...",
+            "move": {
+                "set": 4,
+                "action": "Movement",
+                "limit": 1
+            },
+            "capture": {
+                "set": 4,
+                "action": "Capture",
+                "limit": 1
+            },
+            "talent": {
+                "set": 4,
+                "action": "Protection",
+                "limit": 1
+            }               
+        },
+        "Ien": {
+            "type": 5,
+            "hInfo": "Full description of hero...",
+            "tInfo": "Full description of talent...",
+            "move": {
+                "set": 4,
+                "action": "Movement",
+                "limit": 1
+            },
+            "capture": {
+                "set": 4,
+                "action": "Capture",
+                "limit": 1
+            },
+            "talent": {
+                "set": 4,
+                "action": "Protection",
+                "limit": 1
+            }               
+        },
+        "Raden": {
+            "type": 5,
+            "hInfo": "Full description of hero...",
+            "tInfo": "Full description of talent...",
+            "move": {
+                "set": 4,
+                "action": "Movement",
+                "limit": 1
+            },
+            "capture": {
+                "set": 4,
+                "action": "Capture",
+                "limit": 1
+            },
+            "talent": {
+                "set": 4,
+                "action": "Protection",
+                "limit": 1
+            }               
+        }
+    }
+}

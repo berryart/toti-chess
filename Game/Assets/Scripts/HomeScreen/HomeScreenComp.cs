@@ -1,10 +1,19 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
+using Stater;
 
-public class HomeScreenComp : MonoBehaviour {
+
+public class HomeScreenComp : MonoBehaviour, ISubscrier {
     void Start() {
-        Debug.Log($"Home screen loaeded: {Starter.Client.Store.State["profile"].ToJson()}.");
+        Starter.Client.Store.Subscribe(this);
+        Render(null);
     }
 
+    public void Play() {
+        Starter.Client.Store.Unsubscribe(this);
+        Starter.Client.Play();
+    }
+
+    public void Render(Action action) {
+        Debug.Log($"Home screen loaeded: {Starter.Client.Store.State["profile"].ToJson()}.");
+    }
 }

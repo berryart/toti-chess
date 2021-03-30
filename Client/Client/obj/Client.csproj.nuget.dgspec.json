@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Artem\\Desktop\\toti-chess\\Client\\client\\Client.csproj": {}
+    "C:\\Users\\Artem\\Desktop\\toti-chess\\client\\client\\Client.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Artem\\Desktop\\toti-chess\\Client\\client\\Client.csproj": {
+    "C:\\Users\\Artem\\Desktop\\toti-chess\\client\\client\\Client.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Artem\\Desktop\\toti-chess\\Client\\client\\Client.csproj",
+        "projectUniqueName": "C:\\Users\\Artem\\Desktop\\toti-chess\\client\\client\\Client.csproj",
         "projectName": "Client",
-        "projectPath": "C:\\Users\\Artem\\Desktop\\toti-chess\\Client\\client\\Client.csproj",
+        "projectPath": "C:\\Users\\Artem\\Desktop\\toti-chess\\client\\client\\Client.csproj",
         "packagesPath": "C:\\Users\\Artem\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Artem\\Desktop\\toti-chess\\Client\\client\\obj\\",
+        "outputPath": "C:\\Users\\Artem\\Desktop\\toti-chess\\client\\client\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
